@@ -1,0 +1,137 @@
+/* ── HistoryModal.jsx ── */
+
+/* Dark backdrop */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Modal card */
+.modal {
+  background: #fff;
+  border-radius: 16px;
+  width: 500px;
+  max-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+/* Modal top bar */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  background: #f9fff9;
+}
+
+.modal-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #999;
+  transition: color 0.2s;
+  padding: 4px 8px;
+  border-radius: 50%;
+}
+
+.modal-close:hover {
+  color: #e53935;
+  background: #fff0f0;
+}
+
+/* Empty state */
+.modal-empty {
+  padding: 40px;
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+}
+
+/* Scrollable session list */
+.modal-list {
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modal-list::-webkit-scrollbar       { width: 4px; }
+.modal-list::-webkit-scrollbar-thumb { background: #ddd; border-radius: 4px; }
+
+/* Single session row */
+.history-item {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.2s;
+}
+
+.history-item:hover {
+  border-color: #4caf50;
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.15);
+}
+
+/* Clickable preview area */
+.history-content {
+  flex: 1;
+  padding: 12px 16px;
+  cursor: pointer;
+}
+
+.history-date {
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 6px;
+}
+
+.history-question {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 350px;
+}
+
+.history-count {
+  font-size: 11px;
+  color: #4caf50;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+/* Delete button on the right */
+.history-delete {
+  padding: 0 14px;
+  background: #fff8f8;
+  border: none;
+  border-left: 1px solid #e0e0e0;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+}
+
+.history-delete:hover {
+  background: #e53935;
+}

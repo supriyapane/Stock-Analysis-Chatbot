@@ -1,0 +1,44 @@
+/* ── ChatInput.jsx ── */
+.chat-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-top: 1px solid #e0e0e0;
+  background: #fff;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.chat-input input:focus {
+  border-color: #4caf50;
+}
+
+.chat-input button {
+  padding: 14px 28px;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chat-input button:hover:not(:disabled) {
+  background-color: #43a047;
+}
+
+.chat-input button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}

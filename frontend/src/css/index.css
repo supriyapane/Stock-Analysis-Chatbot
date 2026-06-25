@@ -1,0 +1,25 @@
+/* ── Global Reset & Base ── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f0f0f0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ── App Shell ── */
+.chat-container {
+  width: 820px;
+  height: 100vh;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+}

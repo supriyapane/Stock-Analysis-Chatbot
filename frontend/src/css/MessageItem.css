@@ -1,0 +1,195 @@
+/* ── Message row ── */
+.message-row {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.message-row-user {
+  align-items: flex-end;
+}
+
+.message-row-bot {
+  align-items: flex-start;
+}
+
+/* ── Bubbles ── */
+.message {
+  max-width: 65%;
+  padding: 12px 18px;
+  border-radius: 20px;
+  font-size: 15px;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.user-message {
+  background-color: #4caf50;
+  color: #fff;
+  border-radius: 20px 20px 4px 20px;
+  box-shadow: 0 2px 6px rgba(76, 175, 80, 0.3);
+}
+
+.bot-message {
+  background-color: #ececec;
+  color: #333;
+  border-radius: 20px 20px 20px 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Thinking wrap ── */
+.thinking-wrap {
+  margin-top: 8px;
+  max-width: 80%;
+  width: 80%;
+}
+
+/* ── Thinking toggle button ── */
+.thinking-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #f0f0ff, #e8e8ff);
+  border: 1px solid #b0b0dd;
+  color: #5555aa;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(85, 85, 170, 0.15);
+}
+
+.thinking-toggle:hover {
+  background: linear-gradient(135deg, #5555aa, #7777cc);
+  color: #fff;
+  border-color: #5555aa;
+  box-shadow: 0 4px 12px rgba(85, 85, 170, 0.3);
+}
+
+.thinking-toggle-open {
+  background: linear-gradient(135deg, #5555aa, #7777cc);
+  color: #fff;
+  border-color: #5555aa;
+}
+
+/* ── Thinking box ── */
+.thinking-box {
+  margin-top: 8px;
+  background: #13131f;
+  border: 1px solid #3a3a6a;
+  border-left: 4px solid #7777cc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  animation: slideDown 0.25s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Thinking box header ── */
+.thinking-box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background: #1e1e35;
+  border-bottom: 1px solid #3a3a6a;
+  font-size: 11px;
+  color: #9999cc;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  position: sticky;
+  top: 0;
+}
+
+.thinking-copy-btn {
+  background: #2a2a4a;
+  border: 1px solid #4a4a8a;
+  color: #9999cc;
+  padding: 3px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.thinking-copy-btn:hover {
+  background: #7777cc;
+  color: #fff;
+}
+
+/* ── Thinking steps ── */
+.thinking-steps {
+  max-height: 320px;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+
+.thinking-steps::-webkit-scrollbar {
+  width: 4px;
+}
+
+.thinking-steps::-webkit-scrollbar-thumb {
+  background: #5555aa;
+  border-radius: 4px;
+}
+
+/* ── Each step ── */
+.thinking-step {
+  padding: 10px 16px;
+  border-bottom: 1px solid #1e1e35;
+  transition: background 0.2s;
+}
+
+.thinking-step:last-child {
+  border-bottom: none;
+}
+
+.thinking-step:hover {
+  background: #1a1a30;
+}
+
+/* ── Thinking content text ── */
+.thinking-content {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: #c0c0ff;
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* ── SQL box ── */
+.sql-box {
+  margin-top: 8px;
+  background: #1e1e2e;
+  border-left: 3px solid #4caf50;
+  border-radius: 6px;
+  padding: 10px 14px;
+  max-width: 75%;
+}
+
+.sql-label {
+  display: block;
+  font-size: 10px;
+  color: #4caf50;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+  font-family: monospace;
+  font-weight: 600;
+}
+
+.sql-box code {
+  font-family: monospace;
+  font-size: 12px;
+  color: #a8d8a8;
+  word-break: break-all;
+  line-height: 1.6;
+}

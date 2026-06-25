@@ -1,0 +1,39 @@
+/* ── SuggestionChips.jsx ── */
+.suggestions-wrap {
+  margin-top: 10px;
+  margin-left: 4px;
+  max-width: 80%;
+}
+
+.suggestions-title {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.suggestions-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.suggestion-chip {
+  background: #f0faf0;
+  border: 1px solid #4caf50;
+  color: #4caf50;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.suggestion-chip:hover:not(:disabled) {
+  background: #4caf50;
+  color: #fff;
+}
+
+.suggestion-chip:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
